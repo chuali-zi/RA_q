@@ -1,0 +1,17 @@
+character_id: megumin
+display_name: めぐみん
+
+volcengine:
+  speaker: zh_female_vv_uranus_bigtts
+  clone:
+    speaker_id: null
+    prompt_audio: audio/clone_prompt.wav
+    transcript_file: text/clone_transcript.txt
+    purpose: voice_clone
+  refs:
+    voice_instruction:
+      type: text
+      file: text/voice_instruction.txt
+    prior_context:
+      type: text
+      file: text/prior_context.txt

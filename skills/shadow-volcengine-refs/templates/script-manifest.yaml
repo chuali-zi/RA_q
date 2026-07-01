@@ -1,0 +1,8 @@
+script_id: {{SCRIPT_ID}}
+
+volcengine:
+  session:
+    reuse_section_id: true
+  scene:
+    type: text
+    file: text/scene_context.txt

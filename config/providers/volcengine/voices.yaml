@@ -1,0 +1,14 @@
+# 测试脚本角色 → 火山引擎 speaker（TTS 2.0 音色 ID）
+# 音色列表: https://www.volcengine.com/docs/6561/1257544
+
+defaults:
+  zh-CN:
+    female: zh_female_cancan_uranus_bigtts
+    male: zh_male_shaonianzixin_uranus_bigtts
+  ja-JP:
+    female: zh_female_vv_uranus_bigtts
+
+characters:
+  nalan_yanran: zh_female_cancan_uranus_bigtts
+  xiao_yan: zh_male_shaonianzixin_uranus_bigtts
+  megumin: zh_female_vv_uranus_bigtts

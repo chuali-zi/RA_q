@@ -1,0 +1,22 @@
+character_id: nalan_yanran
+display_name: 纳兰嫣然
+
+volcengine:
+  refs:
+    voice_instruction:
+      type: text
+      file: text/voice_instruction.txt
+      api_fields: [context_texts]
+    prior_context:
+      type: text
+      file: text/prior_context.txt
+      api_fields: [context_texts]
+    visual:
+      type: image
+      file: image/character.png
+      description_file: image/character_desc.txt
+      api_fields: [context_texts]
+  clone:
+    speaker_id: null
+    prompt_audio: audio/clone_prompt.wav
+    purpose: voice_clone

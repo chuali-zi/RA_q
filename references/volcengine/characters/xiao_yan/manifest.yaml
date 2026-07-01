@@ -1,0 +1,16 @@
+character_id: xiao_yan
+display_name: 萧炎
+
+volcengine:
+  refs:
+    voice_instruction:
+      type: text
+      file: text/voice_instruction.txt
+    visual:
+      type: image
+      file: image/character.png
+      description_file: image/character_desc.txt
+  clone:
+    speaker_id: null
+    prompt_audio: audio/clone_prompt.wav
+    purpose: voice_clone

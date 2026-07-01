@@ -1,0 +1,20 @@
+script_id: konosuba-megumin-intro-001
+
+volcengine:
+  session:
+    reuse_section_id: true
+  scene:
+    type: text
+    file: text/scene_context.txt
+  lines:
+    L001:
+      refs:
+        delivery:
+          type: text
+          inline: "声を張り、堂々と宣言する"
+    L005:
+      voice_tag: "[格言を咏むように、余韻を残して]"
+      refs:
+        closing:
+          type: text
+          inline: "ニーチェ引用口調，最後を少し引いてキメる"

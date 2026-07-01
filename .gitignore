@@ -1,0 +1,15 @@
+.env
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.claude/settings.local.json
+
+# 合成产物（保留目录结构）
+output/**/*
+!output/.gitkeep
+!output/**/.gitkeep

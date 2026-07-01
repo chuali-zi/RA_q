@@ -1,0 +1,4 @@
+[submodule "audio/YingHe-music"]
+	path = audio/YingHe-music
+	url = https://github.com/chuali-zi/YingHe-music.git
+	branch = mureka-research

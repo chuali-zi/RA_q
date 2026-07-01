@@ -1,0 +1,30 @@
+script_id: doupo-tuihun-001
+
+volcengine:
+  session:
+    reuse_section_id: true
+  scene:
+    type: text
+    file: text/scene_context.txt
+  lines:
+    L001:
+      refs:
+        delivery:
+          type: text
+          inline: "显式情绪提示：冷到刺骨、居高临下、带压迫性羞辱感；表面平静但每个字都像当众宣判，毫无歉意，略停顿后压出下一句"
+    L002:
+      refs:
+        delivery:
+          type: text
+          inline: "显式情绪提示：讥讽感拉满，压着火说话，怒意从喉咙底下往上顶；声音由低到高明显升级，字字咬紧，「废物」两个字重重砸出去"
+    L003:
+      voice_tag: "[怒目圆睁，掷地有声]"
+      refs:
+        highlight:
+          type: text
+          inline: "显式情绪提示：彻底爆炸、怒火冲顶、少年尊严被点燃；用最强烈的铮铮爆发感喊出，这是全段高光句，掷地有声、像把话砸在大厅中央"
+    L004:
+      refs:
+        delivery:
+          type: text
+          inline: "显式情绪提示：怒意烧到极冷，决绝、锋利、压迫感强；语速明显放缓，一字一顿像下战书，尾音沉下去，留下狠劲和不容退让的冷峻"

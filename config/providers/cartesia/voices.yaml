@@ -1,0 +1,18 @@
+# Shadow 角色 -> Cartesia voice id
+# API docs: https://docs.cartesia.ai/api-reference/tts/bytes
+# Voice IDs can be copied from https://play.cartesia.ai/voices
+#
+# Resolution order:
+# 1. characters.<character_id>
+# 2. defaults.<language>.<gender>
+# 3. CARTESIA_DEFAULT_FEMALE_VOICE_ID / CARTESIA_DEFAULT_MALE_VOICE_ID
+# 4. CARTESIA_DEFAULT_VOICE_ID
+
+defaults:
+  zh-CN:
+    female: bf32f849-7bc9-4b91-8c62-954588efcc30  # Lan - Instructor
+    male: c59c247b-6aa9-4ab6-91f9-9eabea7dc69e    # Tao - Lecturer
+
+characters:
+  nalan_yanran: bf32f849-7bc9-4b91-8c62-954588efcc30  # Lan - Instructor
+  xiao_yan: c59c247b-6aa9-4ab6-91f9-9eabea7dc69e      # Tao - Lecturer

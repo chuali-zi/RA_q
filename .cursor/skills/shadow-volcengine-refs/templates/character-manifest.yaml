@@ -1,0 +1,13 @@
+character_id: {{CHARACTER_ID}}
+display_name: {{DISPLAY_NAME}}
+
+volcengine:
+  speaker: {{SPEAKER_ID}}
+  clone:
+    speaker_id: null
+    prompt_audio: audio/clone_prompt.wav
+    transcript_file: text/clone_transcript.txt
+  refs:
+    voice_instruction:
+      type: text
+      file: text/voice_instruction.txt
